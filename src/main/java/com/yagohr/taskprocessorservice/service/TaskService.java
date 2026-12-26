@@ -20,7 +20,7 @@ public class TaskService {
         }
     }
 
-    private boolean validPayload (Payload payload) {
+    public boolean validPayload (Payload payload) {
 
         if (payload == null)
             return false;
